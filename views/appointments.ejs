@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Appointments</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div class="flex justify-between items-center">
+      <div>
+        <h1 class="text-3xl font-bold">Appointments</h1>
+        <p class="text-base-content/70">Manage all scheduled appointments</p>
+      </div>
+      <a href="/appointments/add" class="btn btn-primary">Add Appointment</a>
+    </div>
+
+<!-- Search / Filter Bar -->
+      <div class="card bg-base-100 shadow-lg rounded-3xl">
+        <div class="card-body p-5">
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+            <label class="input input-bordered rounded-full flex items-center gap-2">
+              <input type="text" class="grow" placeholder="Search patient name..." />
+            </label>
+
+            <select class="select select-bordered rounded-full">
+              <option disabled selected>Filter by Reminder</option>
+              <option>All</option>
+              <option>Scheduled</option>
+              <option>Pending</option>
+              <option>Sent</option>
+            </select>
+
+            <select class="select select-bordered rounded-full">
+              <option disabled selected>Sort by Date</option>
+              <option>Newest First</option>
+              <option>Oldest First</option>
+            </select>
+
+            <button class="btn btn-secondary rounded-full">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="card bg-base-100 shadow-lg rounded-3xl">
+        <div class="card-body p-0">
+          <div class="overflow-x-auto">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th class="pl-6">Patient</th>
+                  <th>Date</th>
+                  <th>Time</th>
+                  <th>Address</th>
+                  <th>Reminder</th>
+                  <th>Route</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover">
+                  <td class="pl-6 font-medium">Sam Winchester</td>
+                  <td>Apr 20</td>
+                  <td>9:00 AM</td>
+                  <td>Downtown</td>
+                  <td><span class="badge badge-success">Sent</span></td>
+                  <td><span class="badge badge-info">Added</span></td>
+                </tr>
+
+                <tr class="hover">
+                  <td class="pl-6 font-medium">Dean Winchester</td>
+                  <td>Apr 20</td>
+                  <td>11:30 AM</td>
+                  <td>North York</td>
+                  <td><span class="badge badge-success">Sent</span></td>
+                  <td><span class="badge badge-info">Added</span></td>
+                </tr>
+
+                <tr class="hover">
+                  <td class="pl-6 font-medium">Taeri Kim</td>
+                  <td>Apr 22</td>
+                  <td>2:00 PM</td>
+                  <td>Scarborough</td>
+                  <td><span class="badge badge-success">Sent</span></td>
+                  <td><span class="badge badge-info">Added</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

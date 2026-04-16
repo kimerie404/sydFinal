@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Patients</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div>
+      <h1 class="text-3xl font-bold">Patients</h1>
+      <p class="text-base-content/70 mt-1">
+        Karen can manage patient information and quickly access related appointments and notes.
+      </p>
+    </div>
+
+    <div class="overflow-x-auto bg-base-100 rounded-2xl shadow-sm">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Patient</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>Next Appointment</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sam Winchester</td>
+            <td>(416) 193-2518</td>
+            <td>Downtown Toronto</td>
+            <td>Apr 20, 9:00 AM</td>
+            <td><span class="badge badge-success">Active</span></td>
+          </tr>
+          <tr>
+            <td>Emily Brown</td>
+            <td>(613) 186-1049</td>
+            <td>North York</td>
+            <td>Apr 20, 11:30 AM</td>
+            <td><span class="badge badge-success">Active</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

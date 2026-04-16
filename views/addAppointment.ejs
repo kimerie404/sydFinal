@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Add Appointment</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div>
+      <h1 class="text-3xl font-bold">Add Appointment</h1>
+      <p class="text-base-content/70 mt-1">
+        When a new appointment is created, reminder records are automatically generated.
+      </p>
+    </div>
+
+    <div class="card bg-base-100 shadow">
+      <div class="card-body space-y-4">
+
+        <input type="text" placeholder="Patient Name" class="input input-bordered w-full" />
+        <input type="date" class="input input-bordered w-full" />
+        <input type="time" class="input input-bordered w-full" />
+        <input type="text" placeholder="Address" class="input input-bordered w-full" />
+
+        <textarea class="textarea textarea-bordered w-full" placeholder="Notes"></textarea>
+
+        <div>
+          <p class="font-semibold mb-2">Reminder Preference</p>
+          <div class="flex gap-4">
+            <label class="label cursor-pointer">
+              <span>1 day before</span>
+              <input type="checkbox" class="checkbox ml-2" />
+            </label>
+            <label class="label cursor-pointer">
+              <span>3 hours before</span>
+              <input type="checkbox" class="checkbox ml-2" />
+            </label>
+          </div>
+        </div>
+
+        <label class="label cursor-pointer">
+          <span>Add to Route</span>
+          <input type="checkbox" class="checkbox ml-2" />
+        </label>
+
+        <button class="btn btn-primary">Create Appointment</button>
+
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

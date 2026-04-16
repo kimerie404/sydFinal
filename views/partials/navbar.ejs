@@ -1,0 +1,51 @@
+<div class="navbar bg-base-100 shadow-md px-10 sticky top-0 z-50">
+  <div class="w-full flex items-center justify-between gap-8">
+
+    <!-- Left -->
+    <div class="flex items-center shrink-0">
+      <a href="/dashboard" class="text-2xl font-bold text-primary">
+        Karen PSW
+      </a>
+    </div>
+
+    <!-- Center -->
+    <div class="flex items-center gap-6 whitespace-nowrap">
+      <a href="/dashboard" class="btn btn-ghost rounded-full px-6">Dashboard</a>
+      <a href="/patients" class="btn btn-ghost rounded-full px-6">Patients</a>
+
+      <details class="dropdown">
+        <summary class="btn btn-ghost rounded-full px-6 m-0 list-none">
+          Scheduling
+        </summary>
+        <ul class="menu dropdown-content bg-base-100 rounded-box w-56 p-2 shadow mt-2">
+          <li><a href="/appointments">Appointments</a></li>
+          <li><a href="/reminders">Reminders</a></li>
+          <li><a href="/route-planning">Route Planning</a></li>
+        </ul>
+      </details>
+
+      <details class="dropdown">
+        <summary class="btn btn-ghost rounded-full px-6 m-0 list-none">
+          Records
+        </summary>
+        <ul class="menu dropdown-content bg-base-100 rounded-box w-56 p-2 shadow mt-2">
+          <li><a href="/notes">Notes</a></li>
+          <li><a href="/sales">Sales</a></li>
+          <li><a href="/inventory">Inventory</a></li>
+          <li><a href="/finance">Finance</a></li>
+          <li><a href="/hst-tracker">HST Tracker</a></li>
+        </ul>
+      </details>
+
+      <a href="/settings" class="btn btn-ghost rounded-full px-6">Settings</a>
+    </div>
+
+    <!-- Right -->
+    <div class="flex items-center shrink-0 ml-8">
+      <a href="/login" class="btn btn-primary rounded-full px-6">
+        Logout
+      </a>
+    </div>
+
+  </div>
+</div>

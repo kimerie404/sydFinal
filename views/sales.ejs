@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Sales</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div>
+      <h1 class="text-3xl font-bold">Sales</h1>
+      <p class="text-base-content/70 mt-1">
+        Karen can track service-related income and payment status.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Monthly Sales</p>
+          <h2 class="text-3xl font-bold">$4,200</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Pending Payments</p>
+          <h2 class="text-3xl font-bold text-warning">$300</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Completed Transactions</p>
+          <h2 class="text-3xl font-bold">18</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="overflow-x-auto bg-base-100 rounded-2xl shadow-sm">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Patient</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Home Visit</td>
+            <td>John Smith</td>
+            <td>Apr 20</td>
+            <td>$120</td>
+            <td><span class="badge badge-success">Paid</span></td>
+          </tr>
+          <tr>
+            <td>Follow-up Visit</td>
+            <td>Emily Brown</td>
+            <td>Apr 18</td>
+            <td>$95</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

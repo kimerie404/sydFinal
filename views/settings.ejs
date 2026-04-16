@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Settings</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div class="space-y-6 max-w-3xl">
+      <div>
+        <h1 class="text-3xl font-bold text-primary">Settings</h1>
+        <p class="text-base-content/70 mt-1">
+          Karen can customize reminder timing and notification preferences.
+        </p>
+      </div>
+
+      <div class="card bg-base-100 shadow-lg rounded-3xl">
+        <div class="card-body p-6 space-y-8">
+          
+          <!-- Reminder Methods -->
+          <div class="space-y-4">
+            <h2 class="text-xl font-bold text-secondary">Reminder Methods</h2>
+            <p class="text-sm text-base-content/60">
+              Choose how Karen will receive reminders.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-primary" checked />
+                <span class="font-medium">In-app</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-primary" checked />
+                <span class="font-medium">Email</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-primary" />
+                <span class="font-medium">SMS</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Reminder Timing -->
+          <div class="space-y-4">
+            <h2 class="text-xl font-bold text-accent">Reminder Timing</h2>
+            <p class="text-sm text-base-content/60">
+              Select when reminders should be sent before an appointment.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-secondary" checked />
+                <span class="font-medium">1 day before</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-secondary" checked />
+                <span class="font-medium">3 hours before</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-secondary" />
+                <span class="font-medium">1 hour before</span>
+              </label>
+
+              <label class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 cursor-pointer">
+                <input type="checkbox" class="checkbox checkbox-secondary" />
+                <span class="font-medium">30 minutes before</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Extra Setting -->
+          <div class="space-y-4">
+            <h2 class="text-xl font-bold text-primary">Default Behavior</h2>
+
+            <label class="flex items-center justify-between p-4 rounded-2xl bg-base-200 cursor-pointer">
+              <span class="font-medium">Automatically generate reminders for new appointments</span>
+              <input type="checkbox" class="toggle toggle-primary" checked />
+            </label>
+          </div>
+
+          <div class="pt-2">
+            <button class="btn btn-primary rounded-full px-8">Save Settings</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

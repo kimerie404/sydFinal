@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Reminders</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+
+    <div>
+      <h1 class="text-3xl font-bold">Reminders</h1>
+      <p class="text-base-content/70">
+        Automatically generated reminders for appointments.
+      </p>
+    </div>
+
+    <div class="overflow-x-auto bg-base-100 rounded-xl shadow">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Patient</th>
+            <th>Appointment</th>
+            <th>Reminder Time</th>
+            <th>Type</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Arthur Morgan</td>
+            <td>Apr 21 9:00 AM</td>
+            <td>Apr 20 9:00 AM</td>
+            <td>In-app</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>John Marston</td>
+            <td>Apr 21 11:30 AM</td>
+            <td>Apr 21 11:30 AM</td>
+            <td>In-app</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

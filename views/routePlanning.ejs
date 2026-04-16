@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Route Planning</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    
+    <div class="space-y-4">
+      <h1 class="text-3xl font-bold">Route Planning</h1>
+
+      <div class="card bg-base-100 shadow">
+        <div class="card-body space-y-3">
+          <div>Stop 1 — Sam Winchester — 9:00 AM</div>
+          <div>Stop 2 — Dean Winchester — 11:30 AM</div>
+          <div>Stop 3 — Taeri Kim — 3:00 PM</div>
+        </div>
+      </div>
+
+      <div class="flex gap-2">
+        <button class="btn btn-primary">Optimize Route</button>
+        <button class="btn btn-outline">View Map</button>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 shadow flex items-center justify-center">
+      <p class="text-base-content/50">Map Placeholder</p>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

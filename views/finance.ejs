@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Finance</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+      <div>
+        <h1 class="text-3xl font-bold">Finance</h1>
+        <p class="text-base-content/70 mt-1">
+          Karen can manage expenses and review financial activity.
+        </p>
+      </div>
+
+      <div class="flex gap-2">
+        <button class="btn btn-primary">Add Expense</button>
+        <button class="btn btn-outline">Upload Receipt</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Income</p>
+          <h2 class="text-3xl font-bold">$4,200</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Expenses</p>
+          <h2 class="text-3xl font-bold">$1,800</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <p class="text-sm text-base-content/60">Net Balance</p>
+          <h2 class="text-3xl font-bold text-primary">$2,400</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Recent Expenses</h2>
+        <div class="overflow-x-auto">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Gas</td>
+                <td>$45</td>
+                <td>Apr 15</td>
+              </tr>
+              <tr>
+                <td>Supplies</td>
+                <td>$82</td>
+                <td>Apr 16</td>
+              </tr>
+              <tr>
+                <td>Parking</td>
+                <td>$12</td>
+                <td>Apr 18</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

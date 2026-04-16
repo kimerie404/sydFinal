@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>Notes</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <h1 class="text-3xl font-bold">Notes</h1>
+
+    <textarea class="textarea textarea-bordered w-full" placeholder="Write visit notes..."></textarea>
+
+    <button class="btn btn-primary">Save Note</button>
+
+    <div class="card bg-base-100 shadow">
+      <div class="card-body">
+        <p class="font-semibold">John Smith</p>
+        <p class="text-sm text-base-content/70">Follow-up needed</p>
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>

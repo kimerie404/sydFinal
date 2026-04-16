@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>HST Tracker</title>
+</head>
+<body>
+  <%- include("partials/sidebar") %>
+    <h1 class="text-3xl font-bold">HST Tracker</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="card bg-base-100 shadow">
+        <div class="card-body">
+          <p>Taxable Sales</p>
+          <h2 class="text-2xl font-bold">$35,000</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow">
+        <div class="card-body">
+          <p>HST Collected</p>
+          <h2 class="text-2xl font-bold">$4,550</h2>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow">
+        <div class="card-body">
+          <p>HST Owing</p>
+          <h2 class="text-2xl font-bold">$2,990</h2>
+        </div>
+      </div>
+    </div>
+
+  <%- include("partials/sidebarMenu") %>
+</body>
+</html>
